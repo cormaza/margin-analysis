@@ -1,0 +1,4 @@
+---Models in module 'account_invoice_margin'---
+---Fields in module 'account_invoice_margin'---
+---XML records in module 'account_invoice_margin'---
+---nothing has changed in this module--

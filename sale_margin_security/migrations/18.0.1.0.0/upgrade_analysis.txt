@@ -1,0 +1,4 @@
+---Models in module 'sale_margin_security'---
+---Fields in module 'sale_margin_security'---
+---XML records in module 'sale_margin_security'---
+---nothing has changed in this module--
